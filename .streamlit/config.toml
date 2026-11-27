@@ -1,0 +1,17 @@
+[theme]
+primaryColor="#00d9ff"
+backgroundColor="#0a0f1f"
+secondaryBackgroundColor="#1a2a5e"
+textColor="#ffffff"
+font="sans serif"
+
+[client]
+showErrorDetails = true
+
+[logger]
+level = "info"
+
+[server]
+port = 8501
+headless = true
+runOnSave = true
